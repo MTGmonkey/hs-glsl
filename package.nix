@@ -7,6 +7,7 @@
   ghcExeOptions = "-O -Wall -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints -threaded -rtsopts -with-rtsopts=-N";
   ghcPackages = p: [
     p.relude
+    p.pretty-simple
   ];
 in
   stdenv.mkDerivation {
