@@ -1,7 +1,7 @@
 {-# LANGUAGE NoImplicitPrelude #-}
 {-# LANGUAGE OverloadedStrings #-}
 
-module Types
+module Language.GLSL
   ( Program
   , Expressions
   , Expression(..)

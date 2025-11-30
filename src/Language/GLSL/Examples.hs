@@ -1,7 +1,7 @@
 {-# LANGUAGE NoImplicitPrelude #-}
 {-# LANGUAGE OverloadedStrings #-}
 
-module Examples (main) where
+module Language.GLSL.Examples (main) where
 
 -- IMPORTS --
 
@@ -9,7 +9,7 @@ import Text.Pretty.Simple
 
 import Relude
 
-import Types
+import Language.GLSL
 
 -- MAIN --
 
